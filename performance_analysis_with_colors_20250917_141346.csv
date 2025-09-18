@@ -1,0 +1,34 @@
+Section,Measure Name,Performance Value,PDF Cell Color,Actual Color,Page,Threshold 2024,Threshold 2025,Meets 2025,Expected Color,Colors Match
+,"Activity requirements
+NA NA  NA",62.00,"RGB(255,255,255)",Gray,2,≥ 50,≥ 50,True,"RGB(115,145,100) - Green",False
+Efficiency measures 3 % 100 % ≥ 50 % 100 % ≥ 50,"Activity requirements
+NA NA  NA",100.00,"RGB(255,255,255)",Gray,2,≥ 33.33,≥ 33.33,True,"RGB(115,145,100) - Green",False
+Efficiency measures 3 % 100 % ≥ 50 % 100 % ≥ 50,"Activity requirements
+NA NA  NA",71.00,"RGB(255,255,255)",Gray,2,≥ 50,≥ 50,True,"RGB(115,145,100) - Green",False
+Efficiency measures 3 100 ≥ 50 100 ≥ 50,"CPC Adult CPC for Kids Q '
+NA
+NA
+NA",100.00,"RGB(255,255,255)",Gray,2,≥ 33.33,≥ 33.33,True,"RGB(115,145,100) - Green",False
+Efficiency measures 3 100 ≥ 50 100 ≥ 50,"CPC Adult CPC for Kids Q '
+NA
+NA
+NA",71.00,"RGB(255,255,255)",Gray,2,≥ 50,≥ 50,True,"RGB(115,145,100) - Green",False
+EFFICIENCY,Threshold Threshold,59.52,"RGB(115,145,100)",Green,4,≤ 81.71,≤ 81.71,True,"RGB(115,145,100) - Green",True
+EFFICIENCY,Threshold Threshold,0.43,"RGB(115,145,100)",Green,4,≤ 2.00,≤ 2.00,True,"RGB(115,145,100) - Green",True
+EFFICIENCY,Threshold Threshold,0.25,"RGB(115,145,100)",Green,4,≤ 1.94,≤ 1.94,True,"RGB(115,145,100) - Green",True
+EFFICIENCY,Threshold Threshold,100.00,"RGB(255,255,255)",Gray,4,≥ 95.00,≥ 95.00,True,"RGB(115,145,100) - Green",False
+WOMEN'S HEALTH," HEDIS MY Prenatal and Postpartum Care: Timeliness of Prenatal Care - Adjusted,",2500.00,"RGB(255,255,255)",Gray,5,≤ 9.20,≤ 9.20,False,"RGB(255,205,65) - Yellow",False
+WOMEN'S HEALTH," HEDIS MY Prenatal and Postpartum Care: Postpartum Care - Adjusted, Unaudited HEDIS",2024.00,"RGB(255,255,255)",Gray,5,≥ 50.45,≥ 52.47,True,"RGB(115,145,100) - Green",False
+WOMEN'S HEALTH," HEDIS MY Prenatal and Postpartum Care: Postpartum Care - Adjusted, Unaudited HEDIS",54.90,"RGB(115,145,100)",Green,5,≥ 42.61,≥ 44.31,True,"RGB(115,145,100) - Green",True
+PEDIATRIC HEALTH, HEDIS MY Well-Child Visits in the First Months of Life: Well-Child Visits in the First,58.44,"RGB(255,205,65)",Yellow,6,≥ 58.38,≥ 61.88,False,"RGB(255,205,65) - Yellow",True
+PEDIATRIC HEALTH, HEDIS MY Well-Child Visits in the First Months of Life - Well-Child Visits- months -,66.10,"RGB(115,145,100)",Green,6,≥ 60.82,≥ 63.25,True,"RGB(115,145,100) - Green",True
+PEDIATRIC HEALTH," HEDIS MY Child and Adolescent Well Care Visits - Ages- years - Adjusted, Unaudited",77.15,"RGB(115,145,100)",Green,6,≥ 35.00,≥ 36.40,True,"RGB(115,145,100) - Green",True
+PEDIATRIC HEALTH," HEDIS MY Child and Adolescent Well Care Visits - Ages- years - Adjusted, Unaudited",73.73,"RGB(115,145,100)",Green,6,≥ 41.37,≥ 43.85,True,"RGB(115,145,100) - Green",True
+PEDIATRIC HEALTH," HEDIS MY Child and Adolescent Well Care Visits - Ages- years - Adjusted, Unaudited",35.82,"RGB(115,145,100)",Green,6,≥ 16.07,≥ 16.71,True,"RGB(115,145,100) - Green",True
+PEDIATRIC HEALTH, HEDIS MY Weight Assessment  Counseling for Nutrition  Physical Activity for Children,7.88,"RGB(255,205,65)",Yellow,6,≥ 40.00,≥ 41.60,False,"RGB(255,205,65) - Yellow",True
+SUPPLEMENTAL eCQM, HEDIS MY Weight Assessment  Counseling for Nutrition  Physical Activity for Children,2024.00,"RGB(255,255,255)",Gray,7,≥ 0.00,≥ 47.71,True,"RGB(115,145,100) - Green",False
+SUPPLEMENTAL eCQM, HEDIS MY Weight Assessment  Counseling for Nutrition  Physical Activity for Children,7.88,"RGB(255,205,65)",Yellow,7,≥ 0.00,≥ 41.60,False,"RGB(255,205,65) - Yellow",True
+SUPPLEMENTAL eCQM," HEDIS MY Glycemic Status Assessment for Patients With Diabetes - Adjusted, Unaudited",2024.00,"RGB(255,255,255)",Gray,7,≥ 50.51,≥ 52.68,True,"RGB(115,145,100) - Green",False
+SUPPLEMENTAL eCQM," HEDIS MY Glycemic Status Assessment for Patients With Diabetes - Adjusted, Unaudited",37.57,"RGB(115,145,100)",Green,7,≥ 0.00,≥ 34.00,True,"RGB(115,145,100) - Green",True
+SUPPLEMENTAL eCQM, HEDIS MY-day Follow-Up After Emergency Department Visit for Mental Illness - Ages-,13.00,"RGB(0,0,0)",Gray,7,≥ 0.00,≥ 0.00,True,"RGB(115,145,100) - Green",False
+PEDIATRIC HEALTH, HEDIS MY Weight Assessment  Counseling for Nutrition  Physical Activity for Children,37.57,"RGB(255,205,65)",Yellow,8,≥ 0.00,≥ 34.00,True,"RGB(115,145,100) - Green",False
